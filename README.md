@@ -79,7 +79,7 @@ ADMIN_ROLE_ID=123456789012345678
 ### 5 — Run the bot
 
 ```bash
-python blinedcloud_bot.py
+python AtlasHost_VPS_Manager.py
 ```
 
 ---
