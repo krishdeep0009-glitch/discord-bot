@@ -1,0 +1,32 @@
+# Secrets — NEVER commit these
+.env
+
+# Database (auto-created)
+*.db
+*.db-shm
+*.db-wal
+
+# Log files (auto-created)
+*.log
+
+# SSH keys / generated files
+ssh_keys/
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
